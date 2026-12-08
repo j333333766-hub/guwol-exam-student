@@ -1,0 +1,48 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>구월중학교 정기시험 학생 안내</title>
+<style>
+:root{--pri:#1f5bd1;--line:#dde2ea;--sub:#5b6575}
+*{box-sizing:border-box}
+body{margin:0;font-family:'Pretendard','Malgun Gothic',system-ui,sans-serif;color:#18202c;background:#f4f6fa;word-break:keep-all;line-height:1.6}
+.top{position:sticky;top:0;z-index:5;background:#0d1b3a;padding:env(safe-area-inset-top) 0 0}
+.hd{color:#fff;font-weight:bold;font-size:15px;padding:8px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.hd small{font-weight:normal;opacity:.75;font-size:12px}
+video{display:block;width:100%;max-height:56vh;aspect-ratio:16/9;background:#000}
+main{max-width:760px;margin:0 auto;padding:12px 12px 40px}
+h2{font-size:17px;margin:6px 2px 10px}
+.sc{list-style:none;margin:0;padding:0}
+.sc li{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:10px;padding:10px 12px;cursor:pointer}
+.sc li.on{border-color:#f0a500;background:#fff8e6;box-shadow:0 0 0 2px #f6c453 inset}
+.sc .h{display:flex;gap:8px;align-items:center;font-weight:bold;font-size:16px}
+.sc .t{flex:none;font-size:13px;color:#fff;background:var(--pri);border-radius:10px;padding:2px 8px}
+.sc ul{margin:6px 0 0;padding-left:20px;font-size:15px}
+.foot{text-align:center;color:var(--sub);font-size:13px;margin-top:16px}
+@media (orientation:landscape) and (min-width:900px){
+ body{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);height:100vh;overflow:hidden}
+ .top{position:static;display:flex;flex-direction:column;justify-content:center}
+ video{max-height:none}
+ main{overflow:auto;height:100vh;max-width:none;width:100%}
+}
+@media (orientation:landscape) and (max-height:500px){.top{position:static}}
+</style></head><body>
+<div class="top"><div class="hd"><span>✏️ 구월중학교 정기시험 학생 안내</span><small id="len"></small></div>
+<video id="v" controls playsinline preload="metadata"></video></div>
+<main>
+<h2>영상 내용 <small style="font-weight:normal;color:var(--sub);font-size:13px">· 누르면 그 장면부터 재생</small></h2>
+<ol class="sc" id="sc"></ol>
+<div class="foot">시험 날짜·시간표·복장 등 자세한 내용은 가정통신문과 담임 선생님 안내를 따르세요.</div>
+</main>
+<script>
+var D = {"mv": {"n": 258, "s": [{"t": 0.0, "h": "정기시험, 이렇게 준비해요!", "l": ["여러분, 정기시험 안내 영상이에요.", "시험 날짜와 시간표는 담임 선생님과 가정통신문으로 안내해요."]}, {"t": 10.0, "h": "시험 날 하루", "l": ["시험 날 아침 조회 때 휴대전화 전원을 끄고 담임 선생님께 내요.", "이동반 학생은 1교시 예비령 전까지 다른 학년 같은 반 교실로 이동해요. 누가 이동하는지는 그날 아침 담임 선생님이 알려 줘요.", "예비령이 울리면 점검을 받고 시험지를 받아요.", "본령이 울리면 45분 동안 시험을 봐요. 교시마다 같은 순서예요."]}, {"t": 36.2, "h": "① 복장", "l": ["시험 기간에는 체육복, 또는 학교 동복 후드 집업을 입어요. 후드 집업은 회색과 검정 모두 돼요.", "세 가지 모두 똑같이 입을 수 있어요. 지퍼는 끝까지 올려요.", "안에는 단추가 없는 티셔츠나 맨투맨을 입어요. 단추가 있는 옷은 안에 입어도 안 돼요.", "단, 학교 생활복만은 예외예요. 생활복은 단추가 있어도 안에 입을 수 있어요.", "단추가 있는 겉옷을 입으면 감독 선생님께 스티커를 받아 직접 붙이고, 떨어지면 바로 다시 받아요.", "모자와 장신구는 하지 않고, 후드 모자나 마스크로 귀 주변을 가리지 않아요."]}, {"t": 78.4, "h": "② 스마트기기", "l": ["스마트워치, 무선이어폰, 스마트 안경, 초소형 카메라처럼 휴대전화를 뺀 스마트기기는 시험 기간에 학교에 가져오지 않아요.", "휴대전화는 1교시 전에 전원을 끄고 담임 선생님께 내요. 종례 때 돌려받아요.", "쓰지 않았어도 몸이나 안경집, 가방, 주머니, 사물함에서 나오면 안 돼요.", "발견되기만 해도 부정행위예요. 그날 본 시험은 모든 과목이 0점이 되고, 선도위원회를 통해 징계를 받을 수 있어요."]}, {"t": 111.4, "h": "③ 필기구", "l": ["필기구는 모두 각자 준비해요. 흑색 연필, 컴퓨터용 사인펜, 지우개, 수정테이프예요.", "샤프는 쓸 수 없어요. 지우개는 플라스틱 케이스가 없는 것만 가져와요. 케이스 안에 물건을 숨길 수 있기 때문이에요.", "필통은 책상 위에 올려 두지 않아요. 교탁 위에도 수정테이프 두 개가 있어요."]}, {"t": 137.1, "h": "④ 매 교시 점검", "l": ["매 교시 시험지를 받기 전에 감독 선생님이 점검해요.", "안경을 벗어 책상 위에 놓고, 소매를 스스로 걷어요.", "선생님이 소매, 옷깃, 단추, 귀 주변과 필기구를 눈으로 확인해요.", "이유 없이 점검을 거부하면 부정행위로 처리될 수 있어요."]}, {"t": 158.0, "h": "⑤ 금속탐지기", "l": ["늦게 오거나 화장실에 다녀온 학생, 부정행위가 의심되는 학생은 금속탐지기로 확인할 수 있어요.", "반응하면 주머니나 소매의 물건을 스스로 꺼내 보이면 돼요.", "금속탐지기 점검 동의서는 정해진 날까지 담임 선생님께 꼭 내요."]}, {"t": 176.5, "h": "⑥ 사물함·서랍·가방", "l": ["사물함은 시험 전날 종례 때 종이테이프로 봉인해요.", "마지막 시험이 끝날 때까지 열 수 없으니, 필요한 교과서와 참고서는 미리 꺼내요.", "노트북 충전함도 같은 기간 봉인해요. 책상 서랍은 모두 비우고, 가방은 교실 앞쪽에 둬요."]}, {"t": 196.2, "h": "⑦ 화장실·지각", "l": ["시험 중에는 화장실에 갈 수 없어요. 답안지를 내도 시험이 끝날 때까지 기다려야 해요.", "쉬는 시간에 꼭 미리 다녀와요. 몸이 아파 꼭 가야 하면 감독 선생님께 말해요. 시험본부 허락을 받아 다녀오고, 돌아오면 다시 확인을 받아요.", "늦으면 먼저 본교무실 시험본부에 가서 확인을 받고, 입실 확인증을 받아 교실에 들어가요."]}, {"t": 222.7, "h": "⑧ 답안지 쓰기", "l": ["OMR 답안지를 받으면 학년, 반, 이름, 과목 코드부터 컴퓨터용 사인펜으로 써요.", "예비 표시는 되도록 하지 말고, 고칠 때는 수정테이프를 써요.", "답안지를 바꾸려면 종료 5분 전까지 말해요.", "종료령이 울리면 바로 필기구를 내려놓아요. 종료령 뒤에 쓰면 부정행위예요."]}, {"t": 246.4, "h": "정직하게!", "l": ["궁금한 점은 담임 선생님이나 교무기획부에 물어보세요.", "모두 정직하게, 그리고 편안한 마음으로 시험을 봐요. 응원할게요!"]}]}, "one": {"n": 253, "s": [{"t": 0.0, "h": "정기시험, 이렇게 준비해요!", "l": ["여러분, 정기시험 안내 영상이에요.", "시험 날짜와 시간표는 담임 선생님과 가정통신문으로 안내해요."]}, {"t": 10.0, "h": "시험 날 하루", "l": ["시험 날 아침 조회 때 휴대전화 전원을 끄고 담임 선생님께 내요.", "이동 없이 우리 교실에서, 번호 순서대로 앉아서 시험을 봐요.", "예비령이 울리면 점검을 받고 시험지를 받아요.", "본령이 울리면 45분 동안 시험을 봐요. 교시마다 같은 순서예요."]}, {"t": 31.4, "h": "① 복장", "l": ["시험 기간에는 체육복, 또는 학교 동복 후드 집업을 입어요. 후드 집업은 회색과 검정 모두 돼요.", "세 가지 모두 똑같이 입을 수 있어요. 지퍼는 끝까지 올려요.", "안에는 단추가 없는 티셔츠나 맨투맨을 입어요. 단추가 있는 옷은 안에 입어도 안 돼요.", "단, 학교 생활복만은 예외예요. 생활복은 단추가 있어도 안에 입을 수 있어요.", "단추가 있는 겉옷을 입으면 감독 선생님께 스티커를 받아 직접 붙이고, 떨어지면 바로 다시 받아요.", "모자와 장신구는 하지 않고, 후드 모자나 마스크로 귀 주변을 가리지 않아요."]}, {"t": 73.5, "h": "② 스마트기기", "l": ["스마트워치, 무선이어폰, 스마트 안경, 초소형 카메라처럼 휴대전화를 뺀 스마트기기는 시험 기간에 학교에 가져오지 않아요.", "휴대전화는 1교시 전에 전원을 끄고 담임 선생님께 내요. 종례 때 돌려받아요.", "쓰지 않았어도 몸이나 안경집, 가방, 주머니, 사물함에서 나오면 안 돼요.", "발견되기만 해도 부정행위예요. 그날 본 시험은 모든 과목이 0점이 되고, 선도위원회를 통해 징계를 받을 수 있어요."]}, {"t": 106.5, "h": "③ 필기구", "l": ["필기구는 모두 각자 준비해요. 흑색 연필, 컴퓨터용 사인펜, 지우개, 수정테이프예요.", "샤프는 쓸 수 없어요. 지우개는 플라스틱 케이스가 없는 것만 가져와요. 케이스 안에 물건을 숨길 수 있기 때문이에요.", "필통은 책상 위에 올려 두지 않아요. 교탁 위에도 수정테이프 두 개가 있어요."]}, {"t": 132.3, "h": "④ 매 교시 점검", "l": ["매 교시 시험지를 받기 전에 감독 선생님이 점검해요.", "안경을 벗어 책상 위에 놓고, 소매를 스스로 걷어요.", "선생님이 소매, 옷깃, 단추, 귀 주변과 필기구를 눈으로 확인해요.", "이유 없이 점검을 거부하면 부정행위로 처리될 수 있어요."]}, {"t": 153.1, "h": "⑤ 금속탐지기", "l": ["늦게 오거나 화장실에 다녀온 학생, 부정행위가 의심되는 학생은 금속탐지기로 확인할 수 있어요.", "반응하면 주머니나 소매의 물건을 스스로 꺼내 보이면 돼요.", "금속탐지기 점검 동의서는 정해진 날까지 담임 선생님께 꼭 내요."]}, {"t": 171.7, "h": "⑥ 사물함·서랍·가방", "l": ["사물함은 시험 전날 종례 때 종이테이프로 봉인해요.", "마지막 시험이 끝날 때까지 열 수 없으니, 필요한 교과서와 참고서는 미리 꺼내요.", "노트북 충전함도 같은 기간 봉인해요. 책상 서랍은 모두 비우고, 가방은 교실 앞쪽에 둬요."]}, {"t": 191.4, "h": "⑦ 화장실·지각", "l": ["시험 중에는 화장실에 갈 수 없어요. 답안지를 내도 시험이 끝날 때까지 기다려야 해요.", "쉬는 시간에 꼭 미리 다녀와요. 몸이 아파 꼭 가야 하면 감독 선생님께 말해요. 시험본부 허락을 받아 다녀오고, 돌아오면 다시 확인을 받아요.", "늦으면 먼저 본교무실 시험본부에 가서 확인을 받고, 입실 확인증을 받아 교실에 들어가요."]}, {"t": 217.8, "h": "⑧ 답안지 쓰기", "l": ["OMR 답안지를 받으면 학년, 반, 이름, 과목 코드부터 컴퓨터용 사인펜으로 써요.", "예비 표시는 되도록 하지 말고, 고칠 때는 수정테이프를 써요.", "답안지를 바꾸려면 종료 5분 전까지 말해요.", "종료령이 울리면 바로 필기구를 내려놓아요. 종료령 뒤에 쓰면 부정행위예요."]}, {"t": 241.5, "h": "정직하게!", "l": ["궁금한 점은 담임 선생님이나 교무기획부에 물어보세요.", "모두 정직하게, 그리고 편안한 마음으로 시험을 봐요. 응원할게요!"]}]}};
+var k = /[?&]v=one\b/.test(location.search) ? 'one' : 'mv', S = D[k], v = document.getElementById('v');
+v.src = k + '.mp4';
+function mmss(t){t=Math.floor(t);return Math.floor(t/60)+':'+('0'+t%60).slice(-2);}
+function esc(s){return s.replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+document.getElementById('len').textContent = mmss(S.n);
+document.getElementById('sc').innerHTML = S.s.map(function(s){return '<li data-t="'+s.t+'"><div class="h"><span class="t">▶ '+mmss(s.t)+'</span>'+esc(s.h)+'</div><ul>'+s.l.map(function(x){return '<li style="border:0;background:none;padding:0;margin:0;cursor:inherit;list-style:disc">'+esc(x)+'</li>';}).join('')+'</ul></li>';}).join('');
+var items = [].slice.call(document.querySelectorAll('#sc > li'));
+items.forEach(function(li){li.onclick=function(){v.currentTime=Number(li.dataset.t);v.play();if(matchMedia('(orientation:portrait)').matches)scrollTo({top:0,behavior:'smooth'});};});
+var on=-1;v.addEventListener('timeupdate',function(){var c=v.currentTime,i=-1;items.forEach(function(li,j){if(Number(li.dataset.t)<=c+0.3)i=j;});if(i===on)return;on=i;items.forEach(function(li,j){li.classList.toggle('on',j===i);});});
+</script></body></html>
